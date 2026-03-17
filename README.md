@@ -106,5 +106,5 @@ Can be extended to AI oracles for real-time market data.
 # Result
 Thus, a smart contract that integrates AI logic for automated negotiation in decentralized commerce is deployed and output verified.
 
-Inspired by AI-enhanced commerce and eBay-like decentralized auctions.
+
 
